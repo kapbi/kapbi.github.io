@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amber Anthill: Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --bg:#fbf7ef; --ink:#33271a; --line:#d9cbb2; --link:#8a4b08; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1d1711; --ink:#f1e6d2; --line:#4d3f2e; --link:#f2b84b; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui, sans-serif; }
+main { max-width:44rem; margin:0 auto; padding:2rem 1.25rem 4rem; }
+h1 { font-size:1.9rem; line-height:1.2; } h2 { font-size:1.2rem; margin-top:2rem; }
+a { color:var(--link); } code { font-size:.9em; overflow-wrap:anywhere; }
+.table { overflow-x:auto; } table { border-collapse:collapse; width:100%; font-size:.93rem; }
+th, td { border:1px solid var(--line); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<ul><li><strong>App:</strong> Amber Anthill, Android package <code>com.amberanthill.game</code></li><li><strong>Developer:</strong> KapBi</li><li><strong>Contact:</strong> <a href="mailto:hello.kapbi@gmail.com">hello.kapbi@gmail.com</a></li><li><strong>Effective date:</strong> 2026-12-31</li></ul>
+<h2>1. Summary</h2>
+<p>Amber Anthill is an offline game. It has no account or login. The current version does not send any data from your device to us or to anyone else. It contains no advertising SDK, no analytics SDK and no billing SDK. It shows no advertisements and sells nothing.</p>
+<h2>2. Data kept on your device</h2>
+<p>The game stores these files in its private app storage:</p>
+<div class="table"><table><thead><tr><th>Data</th><th>What it contains</th><th>Purpose</th></tr></thead><tbody><tr><td>Game save and two backups</td><td>Colony progress, the colony name you type, settings, your privacy choices, tutorial progress, timestamps used for offline progress, and counters left over from earlier test versions</td><td>Run the game, recover from a damaged save, calculate offline progress</td></tr><tr><td>Unlock record (<code>entitlements.json</code>)</td><td>Which nest themes and ant colors you have unlocked</td><td>Keep them after a colony reset</td></tr><tr><td>Diagnostic log (<code>logs/runtime.log</code>, about 64 KB at most)</td><td>Time the game started, engine version, save errors</td><td>Troubleshooting</td></tr><tr><td>Gameplay event log (only while Analytics is ON)</td><td>Up to 500 recent events with timestamps, see section 3</td><td>Understand how the game is played during testing</td></tr></tbody></table></div>
+<p>We cannot see any of these files. The provided Android export settings turn off Android's app-data backup.</p>
+<p>Please do not put personal information in your colony name.</p>
+<h2>3. Optional gameplay event log</h2>
+<p><strong>Analytics is OFF until you turn it on</strong>, either on the first-launch privacy screen or in Settings.</p>
+<p>While it is ON, the game records events such as: first launch, the start screen being shown, start and end of a session (length as a range), tutorial progress, first confirmed dig, first dig, first discovery and first hatch, ants hatched, buildings, research, age advances, prestige, and opening the caravan or offline report (time away as a range).</p>
+<p>The log does not contain your name, email, phone number, advertising ID or device identifiers. It stays on your device and is not transmitted. Test (debug) builds have an "Export analytics log" button that writes a second copy to the app's private storage.</p>
+<p>Turning Analytics OFF, or resetting the colony, erases the logged events. A marker that the first launch was already counted may remain. An exported copy from a test build is not erased by these actions.</p>
+<h2>4. Ads and purchases</h2>
+<p>This version has neither. A personalized-ads choice you may have made in an earlier test version is no longer shown and has no effect.</p>
+<h2>5. Copying your save</h2>
+<p><strong>Copy report for the developer</strong> places a short text on your clipboard: game version, phone model, system version, graphics chip, screen size, settings, colony progress and the last lines of the diagnostic log. It never includes the colony name. The optional event log (section 3) is added only while Analytics is ON. The game does not send this text anywhere.</p>
+<p><strong>Copy Save</strong> places your whole save, including the colony name, on your device's clipboard. <strong>Import Save</strong> reads the clipboard only when you press it. Where the text goes after that is up to you. Other apps or keyboard features on your device may be able to read the clipboard. If you send us a save or a log yourself, for example as test feedback, we receive what it contains and use it only to investigate the problem or evaluate the test.</p>
+<h2>6. Sharing and selling</h2>
+<p>The app does not share or sell data.</p>
+<p>Google Play distributes the app and may collect information about installs, crashes and performance under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We may see aggregated or anonymised reports of this in Google Play Console.</p>
+<h2>7. Retention and deletion</h2>
+<p>Data stays on your device until you delete it.</p>
+<ul><li><strong>Settings → Safe Reset Colony</strong> deletes the save, its backups and the logged gameplay events. It does not delete the unlock record (so you keep your themes), the diagnostic log, the first-launch marker or a test-build export. It also sets Analytics back to OFF.</li><li><strong>Android Settings → Apps → Amber Anthill → Storage → Clear data</strong>, or uninstalling the app, deletes everything the game stored.</li></ul>
+<p>If you sent us feedback, a save or a log, contact us to have it deleted. We delete feedback, saves and logs from testers within 90 days after the test ends.</p>
+<h2>8. Children</h2>
+<p>The game is not directed at children under 13, and we do not knowingly collect data from them.</p>
+<h2>9. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR or CCPA), you may have rights to access, correct or delete personal data. The current version sends us none. For data you sent us yourself, contact <a href="mailto:hello.kapbi@gmail.com">hello.kapbi@gmail.com</a>.</p>
+<h2>10. Changes</h2>
+<p>We will update this page and the effective date before releasing a version that handles data differently.</p>
+</main>
+</body>
+</html>
